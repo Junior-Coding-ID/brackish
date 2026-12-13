@@ -1,0 +1,21 @@
+/* BRACKISH page shell: the canvas is the whole game, letterboxed on creek-dark. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #06151A;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  display: block;
+  box-shadow: 0 0 90px rgba(0, 0, 0, 0.75);
+  cursor: crosshair;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
