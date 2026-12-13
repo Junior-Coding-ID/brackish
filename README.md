@@ -1,8 +1,8 @@
 # BRACKISH — what the day was worth
 
-![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Junior-Coding-ID/brackish/rank.svg)
-![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Junior-Coding-ID/brackish/reward.svg)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Junior-Coding-ID/brackish/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Junior-Coding-ID/brackish/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 One brackish creek, one evening: **17:00 to 19:00**, compressed into three
 minutes. You fish from a dock into three strata — Surface, the golden
